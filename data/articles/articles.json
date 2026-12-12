@@ -1,4 +1,34 @@
 [
+{
+  "slug": "iron-ore-conveyor-peak-load",
+  "title": "South African iron ore data and the peak load under a belt magnet",
+  "summary": "A monthly fall in output tells a mine little about the deepest burden passing under its conveyor magnet. Ask for a loaded belt profile during a busy shift.",
+  "excerpt": "A monthly fall in output tells a mine little about the deepest burden passing under its conveyor magnet. Ask for a loaded belt profile during a busy shift.",
+  "content": "<p>Statistics South Africa reported a 7.3% year-on-year fall in mining production for October 2026. Iron ore output was down 8.3%. These are national production figures. They cannot establish how any single mine operated its conveyors.</p><h2>How can a quieter month produce deeper loads?</h2><p>An illustrative line moving 80,000 tonnes over 200 hours averages 400 tonnes an hour. Moving 72,000 tonnes in 150 hours lifts the operating average to 480 tonnes an hour. Monthly output fell by 10%, yet the running rate rose by 20%.</p><p>The peak may be higher again when a feeder discharges unevenly. At Cowinmagnet South Africa we would compare the measured maximum burden and the normal burden at the proposed magnet position. Belt width alone gives neither measurement.</p><h2>What belongs in the enquiry?</h2><p>For a <a href=\"/en-za/products/magnetic-separation-equipment/suspended-permanent-magnetic-separator/\"><strong>suspended permanent magnetic separator</strong></a>, send the conveyor speed, the trough section, overhead clearance and the approximate dimensions of the tramp iron of concern. Note whether the target is usually visible on the surface or buried close to the belt.</p><p>A photograph of a loaded transfer and a separate drawing of the service access help us compare mounting positions. Where these records are missing, we would flag the open dimensions before recommending a specific model.</p>",
+  "status": "published",
+  "article_type": "news",
+  "category": "Mining & Mineral Processing",
+  "published_at": "2026-12-12T19:35:00+08:00",
+  "updated_at": "2026-12-12T19:35:00+08:00",
+  "author_name": "Cowinmagnet South Africa",
+  "source_url": "https://www.statssa.gov.za/publications/P2041/P2041October2026.pdf",
+  "source_urls": [
+    "https://www.statssa.gov.za/publications/P2041/P2041October2026.pdf"
+  ],
+  "source_title": "Mining production and sales, October 2026 (P2041)",
+  "source_publisher": "Statistics South Africa",
+  "source_published_at": "2026-12-10T12:00:00Z",
+  "cover_image_url": "/assets/images/news/iron-ore-conveyor-peak-load.webp",
+  "cover_image_alt": "Iron ore at a conveyor transfer point in a southern African processing plant",
+  "cover_image_caption": "AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.",
+  "seo_title": "South African iron ore data and the peak load under a belt magnet",
+  "seo_description": "A monthly fall in output tells a mine little about the deepest burden passing under its conveyor magnet. Ask for a loaded belt profile during a busy shift.",
+  "canonical_url": "https://cowinmagnet.co.za/en-za/news/iron-ore-conveyor-peak-load/",
+  "key_takeaways": [
+    "Compare tonnes per running hour over the same period.",
+    "Measure the material depth directly below the proposed suspension point."
+  ]
+},
   {
     "slug": "canada-energy-regulator-approves-trans-mountain-tolls-settlement-energy-reliability-and-se-2026-09-30",
     "title": "Canada energy regulator approves Trans Mountain tolls settlement: Energy, Reliability and Separator Selection Decisions",
