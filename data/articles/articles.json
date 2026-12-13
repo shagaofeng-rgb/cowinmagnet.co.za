@@ -1,5 +1,35 @@
 [
 {
+  "slug": "coal-conveyor-metal-detector-event-log",
+  "title": "What a coal conveyor metal detector log should record",
+  "summary": "A coal handling team can make better use of detector records by matching each event to its feed source, belt run time and confirmed finding.",
+  "excerpt": "A coal handling team can make better use of detector records by matching each event to its feed source, belt run time and confirmed finding.",
+  "content": "<p>Mining Weekly reported on 1 December that Exxaro expected to meet or exceed its coal and manganese volume guidance for the year ending in December. That outlook concerns company volumes. A plant buyer reviewing interruptions on an individual conveyor needs a much smaller unit of comparison.</p><h2>What is the right denominator for an event count?</h2><p>Suppose one transfer line records eight events over 400 operating hours while another logs six over 150 hours. The first has two events per hundred hours. The second has four. The raw count points to the busier line even though the second records events more frequently while running.</p><p>At Cowinmagnet South Africa we would keep both the original event count and the operating hours. Where a weigh scale provides a reliable total, add tonnes conveyed during the same period. Mark interruptions attributed to other plant equipment separately.</p><h2>Which records help with a replacement enquiry?</h2><p>When discussing our <a href=\"/en-za/products/conveyor-metal-detector/\"><strong>Conveyor Metal Detector</strong></a>, bring a sample log with the conveyor identifier, feed source, time, site team’s finding and production delay for each entry. A confirmed metal find, an unconfirmed event and a duplicate entry deserve separate columns.</p><p>If several entries describe one interruption, count the lost minutes once. That small reconciliation gives the purchasing team a sounder basis for estimating downtime. The reported outlook supplies context only and implies no supplier relationship.</p>",
+  "status": "published",
+  "article_type": "news",
+  "category": "Mining & Mineral Processing",
+  "published_at": "2026-12-13T10:15:00+08:00",
+  "updated_at": "2026-12-13T10:15:00+08:00",
+  "author_name": "Cowinmagnet South Africa",
+  "source_url": "https://www.miningweekly.com/article/exxaro-on-track-to-exceed-full-year-coal-manganese-volume-guidance-2026-12-01",
+  "source_urls": [
+    "https://www.miningweekly.com/article/exxaro-on-track-to-exceed-full-year-coal-manganese-volume-guidance-2026-12-01"
+  ],
+  "source_title": "Exxaro on track to exceed full-year coal, manganese volume guidance",
+  "source_publisher": "Mining Weekly",
+  "source_published_at": "2026-12-01T12:00:00Z",
+  "cover_image_url": "/assets/images/news/coal-conveyor-metal-detector-event-log.webp",
+  "cover_image_alt": "Coal on a conveyor passing through a rectangular metal detector frame",
+  "cover_image_caption": "AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.",
+  "seo_title": "What a coal conveyor metal detector log should record",
+  "seo_description": "A coal handling team can make better use of detector records by matching each event to its feed source, belt run time and confirmed finding.",
+  "canonical_url": "https://cowinmagnet.co.za/en-za/news/coal-conveyor-metal-detector-event-log/",
+  "key_takeaways": [
+    "Normalise event counts by conveyor running hours.",
+    "Reconcile each reported interruption with the corresponding production delay."
+  ]
+},
+{
   "slug": "iron-ore-conveyor-peak-load",
   "title": "South African iron ore data and the peak load under a belt magnet",
   "summary": "A monthly fall in output tells a mine little about the deepest burden passing under its conveyor magnet. Ask for a loaded belt profile during a busy shift.",
