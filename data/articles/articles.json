@@ -1,5 +1,35 @@
 [
 {
+  "slug": "drum-magnet-plant-expansion-feed",
+  "title": "Which feed rate belongs on a drum magnet enquiry?",
+  "summary": "Use the tonnes reaching the drum in each expansion phase. Plant nameplate capacity can include parallel lines and leave out a circulating stream.",
+  "excerpt": "Use the tonnes reaching the drum in each expansion phase. Plant nameplate capacity can include parallel lines and leave out a circulating stream.",
+  "content": "<p>Mining Weekly’s Platreef update in South Africa describes a Phase 2 feasibility case with a new concentrator rated at 3.30 million tonnes per year and a combined capacity of 4.10 million tonnes per year. Those figures describe different boundaries on a plant drawing.</p><h2>Follow one stream through the expansion</h2><p>Take an illustrative plant with two parallel screening lines. Only the coarse fraction from one line reaches a proposed drum. Doubling the site intake by adding a third line may leave that particular duty unchanged. Routing a return stream through the original screen could increase it immediately.</p><p>Ask the process team for a marked flow sheet for each phase. Label the fresh feed, any return and the proportion going to the proposed drum. Give normal and peak tonnes per operating hour on the same moisture basis.</p><h2>What should the magnetic fraction contain?</h2><p>A <a href=\"/en-za/products/metal-detection-and-recycling-sorting/drum-magnet/\"><strong>Drum Magnet</strong></a> enquiry should also name the stream the buyer intends to keep. An operator removing stray iron wants to limit useful material carried away with it. A mineral recovery team may value the magnetic fraction itself and need an assay of both outputs.</p><p>We would agree on that distinction before collecting a trial sample. Label each sample with its location and expansion phase so a supplier can reproduce the duty under discussion. This example is independent of the Platreef equipment selection.</p>",
+  "status": "published",
+  "article_type": "news",
+  "category": "Mining & Mineral Processing",
+  "published_at": "2026-12-14T15:46:51+08:00",
+  "updated_at": "2026-12-14T15:46:51+08:00",
+  "author_name": "COWIN MAGNET South Africa",
+  "source_url": "https://www.miningweekly.com/article/platreef-palladiumrhodiumnickelplatinumcoppergold-project-south-africa-update-2026-12-11",
+  "source_urls": [
+    "https://www.miningweekly.com/article/platreef-palladiumrhodiumnickelplatinumcoppergold-project-south-africa-update-2026-12-11"
+  ],
+  "source_title": "Platreef project update, South Africa",
+  "source_publisher": "Mining Weekly",
+  "source_published_at": "2026-12-11T12:00:00Z",
+  "cover_image_url": "/assets/images/news/drum-magnet-plant-expansion-feed.webp",
+  "cover_image_alt": "Horizontal magnetic drum above two material discharge chutes at a mineral processing plant",
+  "cover_image_caption": "AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.",
+  "seo_title": "Which feed rate belongs on a drum magnet enquiry?",
+  "seo_description": "Use the tonnes reaching the drum in each expansion phase. Plant nameplate capacity can include parallel lines and leave out a circulating stream.",
+  "canonical_url": "https://cowinmagnet.co.za/en-za/news/drum-magnet-plant-expansion-feed/",
+  "key_takeaways": [
+    "Mark the stream going to the drum in each expansion phase.",
+    "Agree which output has commercial value before a trial."
+  ]
+},
+{
   "slug": "coal-conveyor-metal-detector-event-log",
   "title": "What a coal conveyor metal detector log should record",
   "summary": "A coal handling team can make better use of detector records by matching each event to its feed source, belt run time and confirmed finding.",
