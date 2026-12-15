@@ -1,5 +1,35 @@
 [
 {
+  "slug": "stockpile-blend-high-gradient-separator",
+  "title": "Which stockpile belongs in a magnetic separation trial?",
+  "summary": "Keep a reference sample from each ore lot before testing a blend. A single average can hide the lot responsible for a change in concentrate quality.",
+  "excerpt": "Keep a reference sample from each ore lot before testing a blend. A single average can hide the lot responsible for a change in concentrate quality.",
+  "content": "<p>The Diamond Fields Advertiser reported that South African iron ore output declined in October compared with a year earlier, while manganese ore output increased. National figures describe separate commodity markets. A plant manager faces a more local question when the make-up of a stockpile changes.</p><h2>Which lot changed the result?</h2><p>Suppose one operation typically feeds a blend of 80% material from stockpile A and 20% from B. A delivery delay shifts the split to 50% from each. A test made on the original blend now represents a different feed from the one the plant expects next week.</p><p>Keep the two lots from that operation separate during the first review. Record their origins, moisture, size distributions and mineralogy. State whether the blending percentages refer to wet or dry mass so that a wetter lot does not distort the comparison.</p><h2>How would we brief the test laboratory?</h2><p>For a <a href=\"/en-za/products/magnetic-separation-equipment/belt-high-gradient-magnetic-separator/\"><strong>Belt High-Gradient Magnetic Separator</strong></a> enquiry, first establish that the mineral of interest has a suitable magnetic response. Ask the laboratory to compare the individual lots with the proposed blends at a consistent feed preparation and to report both product mass and grade.</p><p>A gain in grade means little if the saleable fraction shrinks too far. Compare recovery alongside grade and retain a portion of each original sample in case the supplier needs to reproduce an unexpected result.</p>",
+  "status": "published",
+  "article_type": "news",
+  "category": "Mining & Mineral Processing",
+  "published_at": "2026-12-15T09:12:30+08:00",
+  "updated_at": "2026-12-15T09:12:30+08:00",
+  "author_name": "COWIN MAGNET South Africa",
+  "source_url": "https://dfa.co.za/news/2026-12-13-diamond-slump-and-rail-troubles-weigh-on-northern-cape-mining/",
+  "source_urls": [
+    "https://dfa.co.za/news/2026-12-13-diamond-slump-and-rail-troubles-weigh-on-northern-cape-mining/"
+  ],
+  "source_title": "Diamond slump and rail troubles weigh on Northern Cape mining",
+  "source_publisher": "Diamond Fields Advertiser",
+  "source_published_at": "2026-12-13T12:00:00Z",
+  "cover_image_url": "/assets/images/news/stockpile-blend-high-gradient-separator.webp",
+  "cover_image_alt": "Three pans of contrasting mineral samples beside a stockyard in the Northern Cape",
+  "cover_image_caption": "AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.",
+  "seo_title": "Which stockpile belongs in a magnetic separation trial?",
+  "seo_description": "Keep a reference sample from each ore lot before testing a blend. A single average can hide the lot responsible for a change in concentrate quality.",
+  "canonical_url": "https://cowinmagnet.co.za/en-za/news/stockpile-blend-high-gradient-separator/",
+  "key_takeaways": [
+    "Keep ore lots separate for the first characterisation tests.",
+    "Test a documented blend against the individual lots."
+  ]
+},
+{
   "slug": "drum-magnet-plant-expansion-feed",
   "title": "Which feed rate belongs on a drum magnet enquiry?",
   "summary": "Use the tonnes reaching the drum in each expansion phase. Plant nameplate capacity can include parallel lines and leave out a circulating stream.",
