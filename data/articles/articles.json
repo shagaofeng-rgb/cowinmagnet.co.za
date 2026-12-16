@@ -1,5 +1,35 @@
 [
 {
+  "slug": "iron-ore-drum-trial-dry-tonnes",
+  "title": "Which iron ore drum trial produced more dry tonnes?",
+  "summary": "A 98-tonne load can contain more dry concentrate than a 100-tonne load. Moisture and iron grade belong beside the weighbridge figures in a drum trial.",
+  "excerpt": "A 98-tonne load can contain more dry concentrate than a 100-tonne load. Moisture and iron grade belong beside the weighbridge figures in a drum trial.",
+  "content": "<p>Canadian Mining Journal reports a forecast that the global iron ore surplus could nearly double in 2027 as shipments from Simandou in Guinea rise. For a South African plant comparing the value of two concentrate streams, the first question is how much solid material each one contains.</p><h2>When the lighter load wins</h2><p>Consider two sample runs. The first produces 100 wet tonnes at 10% moisture by mass. Subtracting the water leaves 90 dry tonnes. The second produces 98 wet tonnes at 6% moisture, or 92.12 dry tonnes.</p><p>The second run carries 2.12 extra tonnes of dry solids even though the truck scales show two tonnes less. In this example we still need the assay before we can say which load is worth more.</p><h2>How much of the dry material is iron?</h2><p>For a <a href=\"/en-za/products/metal-detection-and-recycling-sorting/drum-magnet/\"><strong>Drum Magnet</strong></a> comparison, our worksheet pairs each wet weight with a moisture sample from the same lot and an iron assay on a dry basis. Multiply the dry tonnes by the iron fraction to estimate contained iron.</p><p>A lower grade can wipe out the apparent advantage. To compare iron recovery as well, record the dry feed mass and feed grade for each run. Otherwise the larger output might simply reflect more ore entering the drum.</p>",
+  "status": "published",
+  "article_type": "news",
+  "category": "Mining & Mineral Processing",
+  "published_at": "2026-12-16T09:53:01+08:00",
+  "updated_at": "2026-12-16T09:53:01+08:00",
+  "author_name": "COWIN MAGNET South Africa",
+  "source_url": "https://www.canadianminingjournal.com/news/iron-ore-glut-set-to-nearly-double-as-simandou-ramps-up/",
+  "source_urls": [
+    "https://www.canadianminingjournal.com/news/iron-ore-glut-set-to-nearly-double-as-simandou-ramps-up/"
+  ],
+  "source_title": "Iron ore glut set to nearly double as Simandou ramps up - Canadian Mining Journal",
+  "source_publisher": "Canadian Mining Journal",
+  "source_published_at": "2026-12-15T12:00:00Z",
+  "cover_image_url": "/assets/images/news/iron-ore-drum-trial-dry-tonnes.webp",
+  "cover_image_alt": "Two pans of iron ore concentrate with different moisture levels beside a laboratory balance",
+  "cover_image_caption": "AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.",
+  "seo_title": "Which iron ore drum trial produced more dry tonnes?",
+  "seo_description": "A 98-tonne load can contain more dry concentrate than a 100-tonne load. Moisture and iron grade belong beside the weighbridge figures in a drum trial.",
+  "canonical_url": "https://cowinmagnet.co.za/en-za/news/iron-ore-drum-trial-dry-tonnes/",
+  "key_takeaways": [
+    "Convert each measured output to dry tonnes.",
+    "Check iron grade before valuing the concentrate."
+  ]
+},
+{
   "slug": "stockpile-blend-high-gradient-separator",
   "title": "Which stockpile belongs in a magnetic separation trial?",
   "summary": "Keep a reference sample from each ore lot before testing a blend. A single average can hide the lot responsible for a change in concentrate quality.",
