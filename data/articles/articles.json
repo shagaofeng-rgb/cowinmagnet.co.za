@@ -1,5 +1,35 @@
 [
 {
+  "slug": "mine-reserve-conveyor-metal-detector-records",
+  "title": "Does a larger mineral reserve change a metal detector order?",
+  "summary": "A mine can add years of reserves and keep the same conveyor. Check the belt profile and the ore before revising a detector purchase.",
+  "excerpt": "A mine can add years of reserves and keep the same conveyor. Check the belt profile and the ore before revising a detector purchase.",
+  "content": "<p>On 18 December, Tharisa reported that the mineral reserve at Tharisa Minerals had risen by 27% to 139.9 million tonnes. The company reported measured and indicated mineral resources separately.</p><h2>Start with a conveyor drawing</h2><p>A longer mine plan might leave a transfer conveyor exactly as it is. In that case, adding 27% to the dimensions of the existing detector would be hard to justify. A smaller change to the plant could matter much more.</p><p>Take a replacement conveyor with higher sidewalls. The belt can carry the same tonnes per hour as its predecessor while presenting a taller profile through the detector. Bolt heads, splices and the loaded belt all belong on the clearance drawing.</p><h2>When to ask for a second review</h2><p>For a <a href=\"/en-za/products/conveyor-metal-detector/\"><strong>Conveyor Metal Detector</strong></a> enquiry, send the existing opening dimensions and a cross-section of the proposed belt. Identify any change in the ore blend and the metal the plant wants to detect.</p><p>If the belt remains unchanged but a new ore source is planned, the plant can compare representative samples under the same test conditions. That gives a practical reason to revisit detection performance without treating a reserve figure as a machine specification.</p>",
+  "status": "published",
+  "article_type": "news",
+  "category": "Mining & Mineral Processing",
+  "published_at": "2026-12-20T12:37:04+08:00",
+  "updated_at": "2026-12-20T12:37:04+08:00",
+  "author_name": "COWIN MAGNET South Africa",
+  "source_url": "https://www.moneyweb.co.za/mny_sens/tharisa-plc-tharisa-minerals-mineral-reserve-rises-27-to-139-9-mt-and-measured-and-indicated-mineral-resources-rise-40-to-300-0-mt-publication-of-2026-mineral-resource-and-mineral-reserve/",
+  "source_urls": [
+    "https://www.moneyweb.co.za/mny_sens/tharisa-plc-tharisa-minerals-mineral-reserve-rises-27-to-139-9-mt-and-measured-and-indicated-mineral-resources-rise-40-to-300-0-mt-publication-of-2026-mineral-resource-and-mineral-reserve/"
+  ],
+  "source_title": "THARISA PLC – Tharisa Minerals Mineral Reserve rises 27% to 139.9 Mt and Measured and Indicated Mineral Resources rise 40% to 300.0 Mt – Publication of 2026 Mineral Resource And Mineral Reserve Statement - Sens - Moneyweb",
+  "source_publisher": "Tharisa plc via Moneyweb SENS",
+  "source_published_at": "2026-12-18",
+  "cover_image_url": "/assets/images/news/mine-reserve-conveyor-metal-detector-records.webp",
+  "cover_image_alt": "Banded mineral cores and small trays of crushed rock in front of an open pit",
+  "cover_image_caption": "AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.",
+  "seo_title": "Does a larger mineral reserve change a metal detector order?",
+  "seo_description": "A mine can add years of reserves and keep the same conveyor. Check the belt profile and the ore before revising a detector purchase.",
+  "canonical_url": "https://cowinmagnet.co.za/en-za/news/mine-reserve-conveyor-metal-detector-records/",
+  "key_takeaways": [
+    "Review any change in the loaded belt profile.",
+    "Check representative samples if the ore source changes."
+  ]
+},
+{
   "slug": "magnetic-separation-which-stream-has-value",
   "title": "How much valuable mineral leaves with the magnetic reject?",
   "summary": "The magnetic fraction may be the product or a source of losses. A useful trial tracks the mineral the buyer wants in both outlets.",
