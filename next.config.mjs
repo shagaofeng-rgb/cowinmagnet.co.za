@@ -20,7 +20,7 @@ const nextConfig = {
   // Include them explicitly so Vercel's output tracing ships the CSS and application script.
   outputFileTracingIncludes: {
     "/*": ["./admin/**/*"],
-    "/assets/*": ["./assets/za-inner-*.{css,js,svg}", "./assets/images/news/mine-reserve-conveyor-metal-detector-records.webp", "./assets/images/news/magnetic-separation-which-stream-has-value.webp", "./assets/images/news/iron-ore-drum-trial-dry-tonnes.webp", "./assets/images/news/stockpile-blend-high-gradient-separator.webp", "./assets/images/news/drum-magnet-plant-expansion-feed.webp", "./assets/images/news/coal-conveyor-metal-detector-event-log.webp", "./assets/images/news/iron-ore-conveyor-peak-load.webp"]
+    "/assets/*": ["./assets/za-inner-*.{css,js,svg}", "./assets/images/news/crusher-magnet-reject-bin-access.webp", "./assets/images/news/mine-reserve-conveyor-metal-detector-records.webp", "./assets/images/news/magnetic-separation-which-stream-has-value.webp", "./assets/images/news/iron-ore-drum-trial-dry-tonnes.webp", "./assets/images/news/stockpile-blend-high-gradient-separator.webp", "./assets/images/news/drum-magnet-plant-expansion-feed.webp", "./assets/images/news/coal-conveyor-metal-detector-event-log.webp", "./assets/images/news/iron-ore-conveyor-peak-load.webp"]
   },
   async redirects() {
     return [

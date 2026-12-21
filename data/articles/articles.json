@@ -1,5 +1,35 @@
 [
 {
+  "slug": "crusher-magnet-reject-bin-access",
+  "title": "Planning a collection point for iron on the crusher feed belt",
+  "summary": "A convenient place to hang a magnet can be a difficult place to empty a bin. Mark the collection route on the crusher layout.",
+  "excerpt": "A convenient place to hang a magnet can be a difficult place to empty a bin. Mark the collection route on the crusher layout.",
+  "content": "<p>Desert Gold Ventures reported on 18 December that excavation for the feed hopper at its Barani East gravity plant in western Mali was complete. Work on the primary and secondary crusher foundations was at different stages.</p><h2>The walkway and the full bin</h2><p>On a proposed crushing line, draw the space needed to remove the captured metal. Include the route to the collection point. A walkway can fit beside the belt on plan and still stand across the only way to move a full container.</p><p>The collection arrangement depends on how the selected magnet is cleaned. A proposal should say whether the recovered iron stays on the magnet until removal or is discharged by a separate mechanism.</p><h2>What to include in the enquiry</h2><p>For our <a href=\"/en-za/products/magnetic-separation-equipment/suspended-permanent-magnetic-separator/\"><strong>Suspended Permanent Magnetic Separator</strong></a>, send a side view of the conveyor and a plan of the surrounding steelwork. Indicate the available access side and ask how the quoted configuration would be emptied.</p><p>We would review that arrangement with the plant designer before the bin supports are fabricated. The Barani East report describes construction progress and gives no indication that this model has been selected.</p>",
+  "status": "published",
+  "article_type": "news",
+  "category": "Mining & Mineral Processing",
+  "published_at": "2026-12-21T09:27:26+08:00",
+  "updated_at": "2026-12-21T09:27:26+08:00",
+  "author_name": "COWIN MAGNET South Africa",
+  "source_url": "https://desertgold.ca/desert-gold-provides-barani-east-gravity-plant-construction-update/",
+  "source_urls": [
+    "https://desertgold.ca/desert-gold-provides-barani-east-gravity-plant-construction-update/"
+  ],
+  "source_title": "Desert Gold Provides Barani East Gravity Plant Construction Update",
+  "source_publisher": "Desert Gold Ventures",
+  "source_published_at": "2026-12-18",
+  "cover_image_url": "/assets/images/news/crusher-magnet-reject-bin-access.webp",
+  "cover_image_alt": "A feed hopper and partly assembled crushing line on a dry West African mine site",
+  "cover_image_caption": "AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.",
+  "seo_title": "Planning a collection point for iron on the crusher feed belt",
+  "seo_description": "A convenient place to hang a magnet can be a difficult place to empty a bin. Mark the collection route on the crusher layout.",
+  "canonical_url": "https://cowinmagnet.co.za/en-za/news/crusher-magnet-reject-bin-access/",
+  "key_takeaways": [
+    "Leave space to remove a full collection bin.",
+    "Confirm how the collected iron leaves the magnet."
+  ]
+},
+{
   "slug": "mine-reserve-conveyor-metal-detector-records",
   "title": "Does a larger mineral reserve change a metal detector order?",
   "summary": "A mine can add years of reserves and keep the same conveyor. Check the belt profile and the ore before revising a detector purchase.",
