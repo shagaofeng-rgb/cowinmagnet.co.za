@@ -1,5 +1,35 @@
 [
 {
+  "slug": "tailings-sample-depth-magnetic-separator-test",
+  "title": "Which layer of a tailings deposit did the test sample come from?",
+  "summary": "Label each sample with its depth interval. Blend the samples once the plant knows which layers it expects to reclaim together.",
+  "excerpt": "Label each sample with its depth interval. Blend the samples once the plant knows which layers it expects to reclaim together.",
+  "content": "<p>Sibanye-Stillwater announced on 21 December that its subsidiary had agreed to sell the Kloof 2 processing plant and Cooke 4 South tailings storage facility to entities in the DRDGOLD group. The announcement sets out conditions for the transaction.</p><h2>What gets lost in the first blend</h2><p>Consider a different deposit with a coarse upper layer and a finer layer below. The two samples arrive at the laboratory in equal quantities. Mixing them straight away gives the test team a convenient feed that may bear little resemblance to the first month of reclamation.</p><p>If the initial cut will take most of its material from the upper layer, a result for the equal blend cannot tell the operator how that first feed will behave.</p><h2>A first test for a specific mineral</h2><p>Before considering a <a href=\"/en-za/products/magnetic-separation-equipment/belt-high-gradient-magnetic-separator/\"><strong>Belt High-Gradient Magnetic Separator</strong></a>, we would ask the laboratory to identify the target mineral and check its magnetic response by size fraction. The presence of gold in a deposit tells us little about the suitability of this separation stage.</p><p>Retain some of each interval for a second test using the proportions in the reclaim plan. Compare the assays of both outputs with the original feed. The sale announcement makes no claim about the use of this equipment.</p>",
+  "status": "published",
+  "article_type": "news",
+  "category": "Mining & Mineral Processing",
+  "published_at": "2026-12-22T09:16:35+08:00",
+  "updated_at": "2026-12-22T09:16:35+08:00",
+  "author_name": "COWIN MAGNET South Africa",
+  "source_url": "https://www.moneyweb.co.za/mny_sens/sibanye-stillwater-limited-voluntary-announcement-sibanye-stillwater-disposes-of-certain-south-african-gold-surface-assets-to-drdgold-limited/",
+  "source_urls": [
+    "https://www.moneyweb.co.za/mny_sens/sibanye-stillwater-limited-voluntary-announcement-sibanye-stillwater-disposes-of-certain-south-african-gold-surface-assets-to-drdgold-limited/"
+  ],
+  "source_title": "SIBANYE STILLWATER LIMITED – Voluntary announcement – Sibanye-Stillwater disposes of certain South African gold surface assets to DRDGOLD Limited",
+  "source_publisher": "Sibanye-Stillwater via JSE SENS",
+  "source_published_at": "2026-12-21",
+  "cover_image_url": "/assets/images/news/tailings-sample-depth-magnetic-separator-test.webp",
+  "cover_image_alt": "Sample trays beside a stepped tailings embankment and settling pond in southern Africa",
+  "cover_image_caption": "AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.",
+  "seo_title": "Which layer of a tailings deposit did the test sample come from?",
+  "seo_description": "Label each sample with its depth interval. Blend the samples once the plant knows which layers it expects to reclaim together.",
+  "canonical_url": "https://cowinmagnet.co.za/en-za/news/tailings-sample-depth-magnetic-separator-test/",
+  "key_takeaways": [
+    "Keep depth intervals separate until the reclaim plan is clear.",
+    "Check mineral response by size fraction."
+  ]
+},
+{
   "slug": "crusher-magnet-reject-bin-access",
   "title": "Planning a collection point for iron on the crusher feed belt",
   "summary": "A convenient place to hang a magnet can be a difficult place to empty a bin. Mark the collection route on the crusher layout.",
