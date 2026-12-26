@@ -1,5 +1,35 @@
 [
 {
+  "slug": "trial-assembly-suspended-magnet-removal-path",
+  "title": "Can a suspended magnet come out after the plant is built?",
+  "summary": "During trial assembly, check whether the complete magnet can pass between the beams once the roof and platform are in place.",
+  "excerpt": "During trial assembly, check whether the complete magnet can pass between the beams once the roof and platform are in place.",
+  "content": "<p>In a 21 December update, Andrada Mining reported that IntaGrey had completed a trial assembly in Krugersdorp of the circuit housing its TOMRA XRT sorters. The company described civil work at Uis in Namibia separately.</p><h2>What the workshop photograph leaves out</h2><p>An XRT sorter and a magnet perform different jobs. A conveyor buyer can use the same workshop stage to review the frame while the fabricator can still change it.</p><p>Imagine a magnet installed from above before the roof and cable trays go in. A drawing of the final position can show ample clearance above the belt, yet leave no route for the complete assembly to pass through the finished structure.</p><h2>Record the route on the final layout</h2><p>When considering our <a href=\"/en-za/products/magnetic-separation-equipment/suspended-permanent-magnetic-separator/\"><strong>Suspended Permanent Magnetic Separator</strong></a>, ask for the overall dimensions of the proposed cleaning arrangement and the mass of the complete unit. Pass those figures to the project engineer with the final platform and roof drawings.</p><p>We would ask the engineer to mark a feasible removal path and any items that would need to be taken out first. That gives maintenance planners a basis for estimating the shutdown work.</p>",
+  "status": "published",
+  "article_type": "news",
+  "category": "Mining & Mineral Processing",
+  "published_at": "2026-12-26T09:14:17+08:00",
+  "updated_at": "2026-12-26T09:14:17+08:00",
+  "author_name": "COWIN MAGNET South Africa",
+  "source_url": "https://nsx.com.na/operational-update-for-the-period-ended-30-november-2026/",
+  "source_urls": [
+    "https://nsx.com.na/operational-update-for-the-period-ended-30-november-2026/"
+  ],
+  "source_title": "Operational Update for the Period Ended 30 November 2026 | NSX",
+  "source_publisher": "Andrada Mining via NSX",
+  "source_published_at": "2026-12-21",
+  "cover_image_url": "/assets/images/news/trial-assembly-suspended-magnet-removal-path.webp",
+  "cover_image_alt": "A suspended separator above an empty conveyor during workshop assembly",
+  "cover_image_caption": "AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.",
+  "seo_title": "Can a suspended magnet come out after the plant is built?",
+  "seo_description": "During trial assembly, check whether the complete magnet can pass between the beams once the roof and platform are in place.",
+  "canonical_url": "https://cowinmagnet.co.za/en-za/news/trial-assembly-suspended-magnet-removal-path/",
+  "key_takeaways": [
+    "Include the complete assembly in the removal drawing.",
+    "Check the route with the roof and cable trays in place."
+  ]
+},
+{
   "slug": "tailings-sample-depth-magnetic-separator-test",
   "title": "Which layer of a tailings deposit did the test sample come from?",
   "summary": "Label each sample with its depth interval. Blend the samples once the plant knows which layers it expects to reclaim together.",
