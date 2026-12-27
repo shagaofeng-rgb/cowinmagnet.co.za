@@ -1,15 +1,15 @@
 [
 {
   "slug": "suspended-magnet-local-support-supply",
-  "title": "Who supplies the frame for a suspended magnet?",
-  "summary": "When a mine buys the magnet and contracts the frame locally, name the supplier of the connecting hardware before comparing prices.",
-  "excerpt": "When a mine buys the magnet and contracts the frame locally, name the supplier of the connecting hardware before comparing prices.",
-  "content": "<p>On 23 December, Copperbelt Katanga Mining covered the launch of Mingomba Mining’s local content report in Lusaka. The coverage described local procurement and supplier development in Zambia.</p><h2>Where the two quotations meet</h2><p>Consider a separate conveyor project. One quotation covers the magnet up to its lifting lugs. Another covers a fabricated support beam. The buyer has a price for both large items, but neither supplier has allowed for the connecting assembly.</p><p>Ask each bidder to mark the last component it supplies on the same drawing. A gap between the two marks is a missing line in the purchase order. An overlap is a possible double charge.</p><h2>What the fabricator needs</h2><p>For our <a href=\"/en-za/products/magnetic-separation-equipment/suspended-permanent-magnetic-separator/\"><strong>Suspended Permanent Magnetic Separator</strong></a>, the enquiry starts with belt width, speed, material depth and available clearance. The fabricator will also need equipment-specific dimensions, attachment details and loads confirmed for the selected unit.</p><p>Give the two suppliers one drawing revision and identify who will review the completed interface. The project engineer can then confirm the support design before fabrication. If the connector is still missing, the buyer knows whom to call.</p>",
+  "title": "Pricing a suspended magnet with a locally made steel frame",
+  "summary": "The beam is on one quote and the magnet is on the other. Before you add them up, look for the line that covers the connection between the two.",
+  "excerpt": "The beam is on one quote and the magnet is on the other. Before you add them up, look for the line that covers the connection between the two.",
+  "content": "<p>On 23 December, Copperbelt Katanga Mining covered the launch of Mingomba Mining’s local content report in Lusaka. For a mine sourcing steelwork locally, a practical part of the job is spelling out where each supplier’s price ends.</p><h2>An easy item to miss</h2><p>Take a conveyor where a <a href=\"/en-za/products/magnetic-separation-equipment/suspended-permanent-magnetic-separator/\"><strong>Suspended Permanent Magnetic Separator</strong></a> will remove tramp iron from the feed. The equipment quote might end at the lugs, while the fabricator’s price stops at the beam. The purchasing team could have both prices in hand and still have no allowance for the connection.</p><p>Send both suppliers the same drawing. Ask each to mark the last item included in the price. Ask about the gap between the marks, or a bracket that appears on both lists.</p><h2>What the fabricator needs from us</h2><p>The selected unit determines the dimensions, loads and attachment details the project engineer needs to check the support. Tell us whether the quotation should cover the magnet alone or include specific connecting items.</p><p>For a COWIN MAGNET enquiry, send the belt width, speed, material depth and available clearance. Include the local fabricator’s scope so that the two prices can be read together.</p><p><a href=\"/en-za/request-a-quote/?product=Suspended%20Permanent%20Magnetic%20Separator\"><strong>Discuss the magnet supply scope</strong></a></p>",
   "status": "published",
   "article_type": "news",
   "category": "Mining & Mineral Processing",
   "published_at": "2026-12-27T09:27:20+08:00",
-  "updated_at": "2026-12-27T09:27:20+08:00",
+  "updated_at": "2026-12-27T11:24:40+08:00",
   "author_name": "COWIN MAGNET South Africa",
   "source_url": "https://copperbeltkatangamining.com/mingomba-mining-records-k1-billion-in-spending-as-zambia-welcomes-early-local-content-progress/",
   "source_urls": [
@@ -21,12 +21,12 @@
   "cover_image_url": "/assets/images/news/suspended-magnet-local-support-supply.webp",
   "cover_image_alt": "A yellow suspended magnet, fabricated steel frame and loose brackets in a southern African yard",
   "cover_image_caption": "AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.",
-  "seo_title": "Who supplies the frame for a suspended magnet?",
-  "seo_description": "When a mine buys the magnet and contracts the frame locally, name the supplier of the connecting hardware before comparing prices.",
+  "seo_title": "Pricing a suspended magnet with a locally made steel frame",
+  "seo_description": "The beam is on one quote and the magnet is on the other. Before you add them up, look for the line that covers the connection between the two.",
   "canonical_url": "https://cowinmagnet.co.za/en-za/news/suspended-magnet-local-support-supply/",
   "key_takeaways": [
-    "Identify who supplies the connection between magnet and frame.",
-    "Mark the scope of both quotes on one drawing."
+    "Mark the scope of each supplier on one drawing.",
+    "Check the connection between the beam and the magnet."
   ]
 },
 {
