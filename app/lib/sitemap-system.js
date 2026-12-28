@@ -285,7 +285,7 @@ export async function collectSitemapRecords() {
     const loc = canonicalPath(`${siteUrl}/en-za/${section}/${item.slug}/`);
     return {
       loc,
-      canonical: item.canonical_url ? canonicalPath(`${siteUrl}${item.canonical_url}`) : loc,
+      canonical: item.canonical_url ? canonicalPath(item.canonical_url) : loc,
       lastmod: modelLastmod(item, "2026-07-08"),
       status: item.status || "published",
       type: "posts",
