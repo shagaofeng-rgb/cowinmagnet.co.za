@@ -1,5 +1,35 @@
 [
 {
+  "slug": "lithium-concentrate-iron-removal-test",
+  "title": "Is the iron in your lithium concentrate a magnetic target?",
+  "summary": "A lab sheet showing total iron can start a discussion about concentrate quality. It still leaves the plant manager with a question. How much of that iron could be removed without losing saleable material?",
+  "excerpt": "A lab sheet showing total iron can start a discussion about concentrate quality. It still leaves the plant manager with a question. How much of that iron could be removed without losing saleable material?",
+  "content": "<p>On 26 December, GH Extractives reported that Zimbabwe’s Chamber of Mines had raised the possibility of export quotas for producers still building processing plants. The report described a proposal under consideration. While that decision is pending, one question a plant can settle is whether a magnetic stage could help meet a buyer’s iron limit.</p><h2>Which mineral carries the iron?</h2><p>Ask the lab to identify the iron-bearing phases and check whether they occur as separate grains or remain locked in the lithium-bearing material. Grinding finer may change the result, so keep the particle size on every test certificate.</p><p>We would consider a <a href=\"/en-za/products/magnetic-separation-equipment/belt-high-gradient-magnetic-separator/\"><strong>Belt High-Gradient Magnetic Separator</strong></a> for a trial where mineral testing indicates a useful difference in magnetic response. If an iron-bearing grain is still attached to a valuable particle, removing it can cost the plant lithium as well.</p><h2>Price the trial against both assays</h2><p>Weigh both products on a dry basis and have the lab report iron and lithium on the same basis. A lower iron result looks less attractive if much of the lithium reports to the reject stream.</p><p>Send the mineralogy, size distribution and buyer’s limits with your enquiry. Include the proposed tonnes per hour and tell us whether the feed arrives dry or as slurry so we can review the equipment options.</p><p><a href=\"/en-za/request-a-quote/?product=Belt%20High-Gradient%20Magnetic%20Separator\"><strong>Discuss a mineral separation test</strong></a></p>",
+  "status": "published",
+  "article_type": "news",
+  "category": "Mining & Mineral Processing",
+  "published_at": "2026-12-28T09:22:59+08:00",
+  "updated_at": "2026-12-28T09:22:59+08:00",
+  "author_name": "COWIN MAGNET",
+  "source_url": "https://ghextractives.com/zimbabwe-may-delay-lithium-concentrate-export-ban-grant-quotas/",
+  "source_urls": [
+    "https://ghextractives.com/zimbabwe-may-delay-lithium-concentrate-export-ban-grant-quotas/"
+  ],
+  "source_title": "Zimbabwe may delay lithium concentrate export ban, grant quotas - Gh Extractives",
+  "source_publisher": "GH Extractives citing Reuters",
+  "source_published_at": "2026-12-26",
+  "cover_image_url": "/assets/images/news/lithium-concentrate-iron-removal-test.webp",
+  "cover_image_alt": "A sample splitter, pale concentrate and sample trays on a mineral laboratory bench",
+  "cover_image_caption": "AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.",
+  "seo_title": "Is the iron in your lithium concentrate a magnetic target?",
+  "seo_description": "A lab sheet showing total iron can start a discussion about concentrate quality. It still leaves the plant manager with a question. How much of that iron could be removed without losing saleable material?",
+  "canonical_url": "https://cowinmagnet.co.za/en-za/news/lithium-concentrate-iron-removal-test/",
+  "key_takeaways": [
+    "Identify the minerals carrying the iron.",
+    "Check lithium recovery in both fractions before selecting equipment."
+  ]
+},
+{
   "slug": "suspended-magnet-local-support-supply",
   "title": "Pricing a suspended magnet with a locally made steel frame",
   "summary": "The beam is on one quote and the magnet is on the other. Before you add them up, look for the line that covers the connection between the two.",
