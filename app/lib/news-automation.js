@@ -168,7 +168,7 @@ async function loadAutomationData() {
 export async function newsAutomationStatus() {
   const data = await loadAutomationData();
   const approvedPreproduction = data.drafts.filter((draft) => draft.status === "quality_review" && draft.qa?.passed).length;
-  const environmentEnabled = process.env.NEWS_AUTOPUBLISH_ENABLED === "true";
+  const environmentEnabled = internalAutomationEnabled();
   const mode = process.env.NEWS_AUTOPUBLISH_MODE || data.config.mode;
   const productionReady = data.config.enabled === true && environmentEnabled && mode === "production";
   return {
@@ -413,11 +413,17 @@ function buildCandidatePairs(candidates, runs, config) {
   return pairs.sort((left, right) => Number(right.coherent) - Number(left.coherent)).slice(0, Number(config.maxAttemptsPerRun || 6));
 }
 
+// A stale cron secret or CI setting must never start a built-in news job.
+function internalAutomationEnabled() {
+  return false;
+}
+
 export async function runNewsIngest(trigger = "cron", options = {}) {
+  if (!internalAutomationEnabled()) return { result: "disabled", reason: "news_automation_disabled" };
   return withDataLock("news-automation-ingest", async () => {
     const now = options.now ? new Date(options.now) : new Date();
     const data = await loadAutomationData();
-    if (!data.config.enabled || process.env.NEWS_AUTOPUBLISH_ENABLED !== "true") {
+    if (!data.config.enabled || !internalAutomationEnabled()) {
       return { result: "disabled", reason: "News automation is disabled." };
     }
     const maxAgeHours = Number(data.config.candidateMaxAgeHours || 72);
@@ -460,10 +466,11 @@ export async function runNewsIngest(trigger = "cron", options = {}) {
 }
 
 export async function runNewsAutomation(trigger = "cron", options = {}) {
+  if (!internalAutomationEnabled()) return { result: "disabled", reason: "news_automation_disabled" };
   return withDataLock("news-automation-run", async () => {
     const now = options.now ? new Date(options.now) : new Date();
     const data = await loadAutomationData();
-    const environmentEnabled = process.env.NEWS_AUTOPUBLISH_ENABLED === "true";
+    const environmentEnabled = internalAutomationEnabled();
     const mode = process.env.NEWS_AUTOPUBLISH_MODE || data.config.mode;
     if (!data.config.enabled || !environmentEnabled || mode !== "production") throw new Error("News automation is not enabled in production mode.");
     const lastPublished = data.articles.filter((article) => article.status === "published" && article.article_type === "news").sort((a, b) => new Date(b.published_at) - new Date(a.published_at))[0];
