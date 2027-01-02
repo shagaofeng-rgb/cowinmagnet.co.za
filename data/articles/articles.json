@@ -1,5 +1,35 @@
 [
 {
+  "slug": "round-lifting-magnet-scrap-yard-load-trial",
+  "title": "How much scrap will a round lifting magnet pick up per cycle?",
+  "summary": "A yard moving both punchings and bent offcuts needs two trial loads before it can put a sensible handling cost against each tonne.",
+  "excerpt": "A yard moving both punchings and bent offcuts needs two trial loads before it can put a sensible handling cost against each tonne.",
+  "content": "<p>Moneyweb reported on 9 December 2026 that South African scrap recyclers were challenging proposals in the dtic’s draft steel roadmap ahead of a meeting the following day. With the terms under discussion, one figure a yard can check for itself is what it costs to load each grade.</p><h2>Which bin should you test?</h2><p>Start with a normal bin of ferrous punchings. Then look at the bent offcuts. Long pieces can bridge across one another and leave gaps under the magnet face. A neat stack of plate gives a very different contact surface.</p><p>For a <a href=\"/en-za/products/industry-application-equipment/round-electromagnetic-lifting-magnet/\"><strong>Round Electromagnetic Lifting Magnet</strong></a> enquiry, we’d review those two ferrous loads separately. If the pile still contains aluminium, set it aside for a different handling method. A crane rating on its own tells you little about the scrap that will come away with each lift.</p><h2>Price the shift your yard actually runs</h2><p>Ask the lifting team for the net mass moved and elapsed time in an approved trial for each grade. Include the return travel and waiting time at the bin. A quicker pick makes little difference if the truck is waiting for the next bin.</p><p>For an enquiry, describe the pieces, surface condition, crane arrangement and lifts per hour. Give us the duty cycle for the busiest part of the shift so we can review the magnet and power supply together.</p><p><a href=\"/en-za/request-a-quote/?product=Round%20Electromagnetic%20Lifting%20Magnet\"><strong>Request a lifting magnet review</strong></a></p>",
+  "status": "published",
+  "article_type": "news",
+  "category": "Scrap handling",
+  "published_at": "2027-01-02T10:02:40+08:00",
+  "updated_at": "2027-01-02T10:02:40+08:00",
+  "author_name": "COWIN MAGNET South Africa",
+  "source_url": "https://www.moneyweb.co.za/news/industry/scrap-recyclers-push-back-on-dtic-steel-roadmap/",
+  "source_urls": [
+    "https://www.moneyweb.co.za/news/industry/scrap-recyclers-push-back-on-dtic-steel-roadmap/"
+  ],
+  "source_title": "Scrap recyclers push back on dtic steel roadmap - Moneyweb",
+  "source_publisher": "Moneyweb",
+  "source_published_at": "2026-12-09",
+  "cover_image_url": "/assets/images/news/round-lifting-magnet-scrap-yard-load-trial.webp",
+  "cover_image_alt": "Round lifting magnet suspended above short steel offcuts in a scrap yard",
+  "cover_image_caption": "AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.",
+  "seo_title": "How much scrap will a round lifting magnet pick up per cycle?",
+  "seo_description": "A yard moving both punchings and bent offcuts needs two trial loads before it can put a sensible handling cost against each tonne.",
+  "canonical_url": "https://cowinmagnet.co.za/en-za/news/round-lifting-magnet-scrap-yard-load-trial/",
+  "key_takeaways": [
+    "Compare actual loads from two ferrous grades.",
+    "Record the full cycle on an approved trial."
+  ]
+},
+{
   "slug": "drawer-magnet-maize-samp-meal-changeover",
   "title": "Can samp and fine maize meal share a drawer magnet?",
   "summary": "Suppose that after a change from samp to fine meal, a few coarse pieces turn up in the first bag. Where did they sit while the line was being cleared?",
